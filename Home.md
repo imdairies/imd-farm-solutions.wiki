@@ -1,6 +1,6 @@
 ![IMDairies Logo](https://static.wixstatic.com/media/c5752a_bc67dbe3d7cb4923b606c8c168d237a7~mv2.png/v1/fill/w_198,h_102,al_c,q_80,usm_0.66_1.00_0.01/c5752a_bc67dbe3d7cb4923b606c8c168d237a7~mv2.webp)
 
-# **Welcome to the IMD Farm Solutions wiki!**
+# **Welcome to the IMD Farm Solutions wiki**
 
 We are a family owned dairy farm. You can find out more about us on our [website](https://imdairies.wixsite.com/home/about).
 
